@@ -4,10 +4,10 @@ class MockData {
 
     companion object {
 
-        public val tokenRequest = TokenRequest("fbc0823a-ecdd-41c8-a40d-4449409c305b", "CE1083400E454594B79B4A310A89D128", "client_credentials")
+        public val tokenRequest = TokenRequest("YOUR_CLIENT_ID_HERE", "YOUR_CLIENT_SECRET_HERE", "client_credentials")
 
         private val orderAmount = OrderAmount(
-            50000,
+            100,
             "INR"
         )
 
