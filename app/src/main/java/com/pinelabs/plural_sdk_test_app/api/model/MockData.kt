@@ -4,7 +4,11 @@ class MockData {
 
     companion object {
 
-        public val tokenRequest = TokenRequest("YOUR_CLIENT_ID_HERE", "YOUR_CLIENT_SECRET_HERE", "client_credentials")
+        public val tokenRequest = TokenRequest(
+            "YOUR_CLIENT_ID_HERE",
+            "YOUR_CLIENT_SECRET_HERE",
+            "client_credentials"
+        )
 
         private val orderAmount = OrderAmount(
             100,
@@ -55,7 +59,8 @@ class MockData {
             "",
             orderAmount,
             false,
-            purchaseDetails
+            purchaseDetails,
+            "IFRAME"
         )
 
     }
