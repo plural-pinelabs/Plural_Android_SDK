@@ -274,7 +274,7 @@ class NetBankingFragment : Fragment(), NetBankAllAdapter.OnItemClickListener {
             deviceInfo
         )
         val processPaymentRequest =
-            ProcessPaymentRequest(null, null, netBankingData, extras, null, null)
+            ProcessPaymentRequest(null, null, null,null,netBankingData, extras, null, null)
         return processPaymentRequest;
     }
 
