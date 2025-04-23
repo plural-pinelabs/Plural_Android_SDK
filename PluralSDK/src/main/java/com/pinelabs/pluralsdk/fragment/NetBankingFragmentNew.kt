@@ -285,7 +285,7 @@ class NetBankingFragmentNew : Fragment(), NetBankAllAdapterNew.OnItemClickListen
             null
         )
         val processPaymentRequest =
-            ProcessPaymentRequest(null, null, null, null, netBankingData, extras, null, null, Utils.createSDKData(requireActivity()))
+            ProcessPaymentRequest(null, null, null, null, null,netBankingData, extras, null, null, Utils.createSDKData(requireActivity()))
         return processPaymentRequest;
     }
 
@@ -540,6 +540,28 @@ class NetBankingFragmentNew : Fragment(), NetBankAllAdapterNew.OnItemClickListen
     }
 
     fun setBankGrid(view: View?, bankList: List<NetBank?>) {
+
+        val linear1 = view?.findViewById<LinearLayout>(R.id.linear_1)
+        val linear2 = view?.findViewById<LinearLayout>(R.id.linear_2)
+        val linear3 = view?.findViewById<LinearLayout>(R.id.linear_3)
+        val linear4 = view?.findViewById<LinearLayout>(R.id.linear_4)
+        val linear5 = view?.findViewById<LinearLayout>(R.id.linear_5)
+        linear1?.setOnClickListener {
+            this.onItemClick(bankList[0])
+        }
+        linear2?.setOnClickListener {
+            this.onItemClick(bankList[1])
+        }
+        linear3?.setOnClickListener {
+            this.onItemClick(bankList[2])
+        }
+        linear4?.setOnClickListener {
+            this.onItemClick(bankList[3])
+        }
+        linear5?.setOnClickListener {
+            this.onItemClick(bankList[4])
+        }
+
         val img1 = view?.findViewById<ImageView>(R.id.img_bank_1)
         val img2 = view?.findViewById<ImageView>(R.id.img_bank_2)
         val img3 = view?.findViewById<ImageView>(R.id.img_bank_3)
